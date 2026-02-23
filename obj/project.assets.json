@@ -179,6 +179,123 @@
           }
         }
       },
+      "org.k2fsa.sherpa.onnx/1.12.25": {
+        "type": "package",
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.linux-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.linux-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x86": "1.12.25"
+        },
+        "compile": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/linux-arm64/native/libonnxruntime.so": {
+            "assetType": "native",
+            "rid": "linux-arm64"
+          },
+          "runtimes/linux-arm64/native/libsherpa-onnx-c-api.so": {
+            "assetType": "native",
+            "rid": "linux-arm64"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/linux-x64/native/libonnxruntime.so": {
+            "assetType": "native",
+            "rid": "linux-x64"
+          },
+          "runtimes/linux-x64/native/libsherpa-onnx-c-api.so": {
+            "assetType": "native",
+            "rid": "linux-x64"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/osx-arm64/native/libonnxruntime.1.23.2.dylib": {
+            "assetType": "native",
+            "rid": "osx-arm64"
+          },
+          "runtimes/osx-arm64/native/libonnxruntime.dylib": {
+            "assetType": "native",
+            "rid": "osx-arm64"
+          },
+          "runtimes/osx-arm64/native/libsherpa-onnx-c-api.dylib": {
+            "assetType": "native",
+            "rid": "osx-arm64"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/osx-x64/native/libonnxruntime.1.23.2.dylib": {
+            "assetType": "native",
+            "rid": "osx-x64"
+          },
+          "runtimes/osx-x64/native/libonnxruntime.dylib": {
+            "assetType": "native",
+            "rid": "osx-x64"
+          },
+          "runtimes/osx-x64/native/libsherpa-onnx-c-api.dylib": {
+            "assetType": "native",
+            "rid": "osx-x64"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/onnxruntime.dll": {
+            "assetType": "native",
+            "rid": "win-arm64"
+          },
+          "runtimes/win-arm64/native/sherpa-onnx-c-api.dll": {
+            "assetType": "native",
+            "rid": "win-arm64"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/win-x64/native/onnxruntime.dll": {
+            "assetType": "native",
+            "rid": "win-x64"
+          },
+          "runtimes/win-x64/native/sherpa-onnx-c-api.dll": {
+            "assetType": "native",
+            "rid": "win-x64"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/win-x86/native/onnxruntime.dll": {
+            "assetType": "native",
+            "rid": "win-x86"
+          },
+          "runtimes/win-x86/native/sherpa-onnx-c-api.dll": {
+            "assetType": "native",
+            "rid": "win-x86"
+          }
+        }
+      },
       "System.Speech/8.0.0": {
         "type": "package",
         "compile": {
@@ -354,6 +471,49 @@
           "buildTransitive/Microsoft.WindowsAppSDK.targets": {}
         }
       },
+      "org.k2fsa.sherpa.onnx/1.12.25": {
+        "type": "package",
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.linux-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.linux-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x86": "1.12.25"
+        },
+        "compile": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {
+        "type": "package",
+        "native": {
+          "runtimes/win-arm64/native/onnxruntime.dll": {},
+          "runtimes/win-arm64/native/sherpa-onnx-c-api.dll": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {
+        "type": "package"
+      },
       "System.Speech/8.0.0": {
         "type": "package",
         "compile": {
@@ -523,6 +683,49 @@
           "buildTransitive/Microsoft.WindowsAppSDK.targets": {}
         }
       },
+      "org.k2fsa.sherpa.onnx/1.12.25": {
+        "type": "package",
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.linux-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.linux-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x86": "1.12.25"
+        },
+        "compile": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+        "type": "package",
+        "native": {
+          "runtimes/win-x64/native/onnxruntime.dll": {},
+          "runtimes/win-x64/native/sherpa-onnx-c-api.dll": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {
+        "type": "package"
+      },
       "System.Speech/8.0.0": {
         "type": "package",
         "compile": {
@@ -690,6 +893,49 @@
         "build": {
           "buildTransitive/Microsoft.WindowsAppSDK.props": {},
           "buildTransitive/Microsoft.WindowsAppSDK.targets": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx/1.12.25": {
+        "type": "package",
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.linux-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.linux-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x86": "1.12.25"
+        },
+        "compile": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/sherpa-onnx.dll": {}
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+        "type": "package"
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {
+        "type": "package",
+        "native": {
+          "runtimes/win-x86/native/onnxruntime.dll": {},
+          "runtimes/win-x86/native/sherpa-onnx-c-api.dll": {}
         }
       },
       "System.Speech/8.0.0": {
@@ -1676,6 +1922,126 @@
         "tools/x86/GenXbf.dll"
       ]
     },
+    "org.k2fsa.sherpa.onnx/1.12.25": {
+      "sha512": "jj/iGh0gwpP3z7NvjUu4ZY9/vhBK6bMDsGeLmvtkqO+RazEqcJke6omxMDG2GP2HTqYscpeFRxKnWAYlRqw/MQ==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net20/sherpa-onnx.dll",
+        "lib/net35/sherpa-onnx.dll",
+        "lib/net40/sherpa-onnx.dll",
+        "lib/net45/sherpa-onnx.dll",
+        "lib/net6.0/sherpa-onnx.dll",
+        "lib/net7.0/sherpa-onnx.dll",
+        "lib/net8.0/sherpa-onnx.dll",
+        "lib/netstandard2.0/sherpa-onnx.dll",
+        "org.k2fsa.sherpa.onnx.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.nuspec"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {
+      "sha512": "p93S7vYj8ZtAbrOcekdie4Ec2AjvDs1sDF+SpxaVZ8g/Sc4MagdNbhasL2ObgO3APoHBY0yGEwuZ1Op910xUyg==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.linux-arm64.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.linux-arm64.nuspec",
+        "runtimes/linux-arm64/native/libonnxruntime.so",
+        "runtimes/linux-arm64/native/libsherpa-onnx-c-api.so"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {
+      "sha512": "uA0akQclIKIV9TeCRreCzgSafWd7Y2TBOl2DwaX7yS0EogrepC0j/9lz4urT+WeAKmjQlxRYsF2Vn+KZLZCYJA==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.linux-x64.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.linux-x64.nuspec",
+        "runtimes/linux-x64/native/libonnxruntime.so",
+        "runtimes/linux-x64/native/libsherpa-onnx-c-api.so"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {
+      "sha512": "XcpIRtCilKKjjrTQMKsv/VLXZ2yQV+vwldWpI43TqBjK8WYNG4ihFkJmXcuS8hKFrAYKL20ZcEiZjTpunD4TNA==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.osx-arm64.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.osx-arm64.nuspec",
+        "runtimes/osx-arm64/native/libonnxruntime.1.23.2.dylib",
+        "runtimes/osx-arm64/native/libonnxruntime.dylib",
+        "runtimes/osx-arm64/native/libsherpa-onnx-c-api.dylib"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {
+      "sha512": "BGBOeo4hnW65d3nMIv9mY4Wvx7eJtT7GLKFPET0I2gvR7ldy3sPfChlybJNhHyL4Bgt3uuU3XIvHvQtXBZoNNQ==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.osx-x64.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.osx-x64.nuspec",
+        "runtimes/osx-x64/native/libonnxruntime.1.23.2.dylib",
+        "runtimes/osx-x64/native/libonnxruntime.dylib",
+        "runtimes/osx-x64/native/libsherpa-onnx-c-api.dylib"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {
+      "sha512": "gDaGZLmW7gv6Mu/IxaUDs1EquiQdRLQ6RsPQlZiUdqsyaE8MHLcMnjkvJ+pl0q8RGb5TPj9g540tL9vU13h3RQ==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.win-arm64.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.win-arm64.nuspec",
+        "runtimes/win-arm64/native/onnxruntime.dll",
+        "runtimes/win-arm64/native/sherpa-onnx-c-api.dll"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+      "sha512": "vbLP/MDEsEBtByaS/Ckk58TgnJ/SEtXMcbr3l/3le30q2xNwgcAZeq9jHN0QYvA0pYtxsABYpVOhVoHUVqWzdg==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.win-x64.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.win-x64.nuspec",
+        "runtimes/win-x64/native/onnxruntime.dll",
+        "runtimes/win-x64/native/sherpa-onnx-c-api.dll"
+      ]
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {
+      "sha512": "+jTCvl1uqAHoEDTrrg8lKIQWUXbfqkvQpHmO/PjWib3X/HCSqcFw0DRJ5sAA3nIC2WOFUrVUrzZ2Hqua4iiS/A==",
+      "type": "package",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "org.k2fsa.sherpa.onnx.runtime.win-x86.1.12.25.nupkg.sha512",
+        "org.k2fsa.sherpa.onnx.runtime.win-x86.nuspec",
+        "runtimes/win-x86/native/onnxruntime.dll",
+        "runtimes/win-x86/native/sherpa-onnx-c-api.dll"
+      ]
+    },
     "System.Speech/8.0.0": {
       "sha512": "CNuiA6vb95Oe5PRjClZEBiaju31vwB8OIeCgeSBXyZL6+MS4RVVB2X/C11z0xCkooHE3Vy91nM2z76emIzR+sg==",
       "type": "package",
@@ -1709,7 +2075,8 @@
       "Microsoft.Windows.CsWinRT >= 2.1.3",
       "Microsoft.Windows.SDK.BuildTools >= 10.0.26100.1",
       "Microsoft.WindowsAppSDK >= 1.6.250108002",
-      "System.Speech >= 8.0.0"
+      "System.Speech >= 8.0.0",
+      "org.k2fsa.sherpa.onnx >= 1.12.25"
     ]
   },
   "packageFolders": {
@@ -1773,6 +2140,10 @@
           "System.Speech": {
             "target": "Package",
             "version": "[8.0.0, )"
+          },
+          "org.k2fsa.sherpa.onnx": {
+            "target": "Package",
+            "version": "[1.12.25, )"
           }
         },
         "imports": [

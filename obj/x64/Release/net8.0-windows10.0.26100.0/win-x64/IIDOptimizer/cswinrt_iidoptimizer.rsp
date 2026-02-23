@@ -63,6 +63,8 @@ C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\
 --refs 
  C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.22\ref\net8.0\netstandard.dll
 --refs 
+ C:\Users\mike.OPENTHEORY\.nuget\packages\org.k2fsa.sherpa.onnx\1.12.25\lib\net8.0\sherpa-onnx.dll
+--refs 
  C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.22\ref\net8.0\System.AppContext.dll
 --refs 
  C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.22\ref\net8.0\System.Buffers.dll

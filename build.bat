@@ -13,6 +13,14 @@ if %ERRORLEVEL% neq 0 (
     exit /b 1
 )
 
+:: Kill running app if needed
+tasklist /FI "IMAGENAME eq TextExtractorWin.exe" 2>nul | find /I "TextExtractorWin.exe" >nul
+if %ERRORLEVEL% equ 0 (
+    echo Stopping running TextExtractor...
+    taskkill /IM TextExtractorWin.exe /F >nul 2>&1
+    timeout /t 2 /nobreak >nul
+)
+
 :: Get script directory
 set "SCRIPT_DIR=%~dp0"
 cd /d "%SCRIPT_DIR%"
@@ -51,6 +59,11 @@ if exist "%OUTPUT_DIR%\TextExtractorWin.exe" (
     echo Copying to dist folder...
     if not exist "%DIST_DIR%" mkdir "%DIST_DIR%"
     xcopy /E /Y /Q "%OUTPUT_DIR%\*" "%DIST_DIR%\" >nul
+    if %ERRORLEVEL% neq 0 (
+        echo ERROR: Failed to copy files to dist. Is the app still running?
+        pause
+        exit /b 1
+    )
     echo.
     echo ========================================
     echo BUILD SUCCESSFUL!
@@ -59,11 +72,9 @@ if exist "%OUTPUT_DIR%\TextExtractorWin.exe" (
     echo Output location:
     echo   %DIST_DIR%
     echo.
-    echo To create desktop shortcut, run:
-    echo   powershell -ExecutionPolicy Bypass -File CreateShortcut.ps1 -ExePath "%DIST_DIR%\TextExtractorWin.exe"
-    echo.
 ) else (
     echo WARNING: Could not find published executable. Check build output.
 )
 
+pause
 endlocal

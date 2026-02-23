@@ -62,6 +62,10 @@
             "System.Speech": {
               "target": "Package",
               "version": "[8.0.0, )"
+            },
+            "org.k2fsa.sherpa.onnx": {
+              "target": "Package",
+              "version": "[1.12.25, )"
             }
           },
           "imports": [

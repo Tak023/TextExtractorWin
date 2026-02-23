@@ -226,7 +226,7 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
         
         private void InitTypeTables()
         {
-            _typeNameTable = new string[59];
+            _typeNameTable = new string[64];
             _typeNameTable[0] = "Microsoft.UI.Xaml.Controls.XamlControlsResources";
             _typeNameTable[1] = "Microsoft.UI.Xaml.ResourceDictionary";
             _typeNameTable[2] = "Object";
@@ -282,12 +282,17 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
             _typeNameTable[52] = "Microsoft.UI.Xaml.Window";
             _typeNameTable[53] = "System.Threading.SynchronizationContext";
             _typeNameTable[54] = "TextExtractorWin.Views.ShortcutsSettingsPage";
-            _typeNameTable[55] = "TextExtractorWin.Views.SpeechSettingsPage";
-            _typeNameTable[56] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
-            _typeNameTable[57] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
-            _typeNameTable[58] = "Int32";
+            _typeNameTable[55] = "Microsoft.UI.Xaml.Controls.ProgressBar";
+            _typeNameTable[56] = "Microsoft.UI.Xaml.Controls.Primitives.RangeBase";
+            _typeNameTable[57] = "Microsoft.UI.Xaml.Controls.ProgressBarTemplateSettings";
+            _typeNameTable[58] = "Microsoft.UI.Xaml.Controls.ProgressRing";
+            _typeNameTable[59] = "Microsoft.UI.Xaml.Controls.ProgressRingTemplateSettings";
+            _typeNameTable[60] = "TextExtractorWin.Views.SpeechSettingsPage";
+            _typeNameTable[61] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
+            _typeNameTable[62] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
+            _typeNameTable[63] = "Int32";
 
-            _typeTable = new global::System.Type[59];
+            _typeTable = new global::System.Type[64];
             _typeTable[0] = typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources);
             _typeTable[1] = typeof(global::Microsoft.UI.Xaml.ResourceDictionary);
             _typeTable[2] = typeof(global::System.Object);
@@ -343,10 +348,15 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
             _typeTable[52] = typeof(global::Microsoft.UI.Xaml.Window);
             _typeTable[53] = typeof(global::System.Threading.SynchronizationContext);
             _typeTable[54] = typeof(global::TextExtractorWin.Views.ShortcutsSettingsPage);
-            _typeTable[55] = typeof(global::TextExtractorWin.Views.SpeechSettingsPage);
-            _typeTable[56] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
-            _typeTable[57] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
-            _typeTable[58] = typeof(global::System.Int32);
+            _typeTable[55] = typeof(global::Microsoft.UI.Xaml.Controls.ProgressBar);
+            _typeTable[56] = typeof(global::Microsoft.UI.Xaml.Controls.Primitives.RangeBase);
+            _typeTable[57] = typeof(global::Microsoft.UI.Xaml.Controls.ProgressBarTemplateSettings);
+            _typeTable[58] = typeof(global::Microsoft.UI.Xaml.Controls.ProgressRing);
+            _typeTable[59] = typeof(global::Microsoft.UI.Xaml.Controls.ProgressRingTemplateSettings);
+            _typeTable[60] = typeof(global::TextExtractorWin.Views.SpeechSettingsPage);
+            _typeTable[61] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
+            _typeTable[62] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
+            _typeTable[63] = typeof(global::System.Int32);
         }
 
         private int LookupTypeIndexByName(string typeName)
@@ -396,8 +406,10 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
         private object Activate_51_MainWindow() { return new global::TextExtractorWin.Views.MainWindow(); }
         private object Activate_53_SynchronizationContext() { return new global::System.Threading.SynchronizationContext(); }
         private object Activate_54_ShortcutsSettingsPage() { return new global::TextExtractorWin.Views.ShortcutsSettingsPage(); }
-        private object Activate_55_SpeechSettingsPage() { return new global::TextExtractorWin.Views.SpeechSettingsPage(); }
-        private object Activate_56_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
+        private object Activate_55_ProgressBar() { return new global::Microsoft.UI.Xaml.Controls.ProgressBar(); }
+        private object Activate_58_ProgressRing() { return new global::Microsoft.UI.Xaml.Controls.ProgressRing(); }
+        private object Activate_60_SpeechSettingsPage() { return new global::TextExtractorWin.Views.SpeechSettingsPage(); }
+        private object Activate_61_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
         private void StaticInitializer_0_XamlControlsResources() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources).TypeHandle);
         private void StaticInitializer_4_Color() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Windows.UI.Color).TypeHandle);
         private void StaticInitializer_5_ValueType() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.ValueType).TypeHandle);
@@ -430,9 +442,13 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
         private void StaticInitializer_51_MainWindow() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::TextExtractorWin.Views.MainWindow).TypeHandle);
         private void StaticInitializer_53_SynchronizationContext() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Threading.SynchronizationContext).TypeHandle);
         private void StaticInitializer_54_ShortcutsSettingsPage() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::TextExtractorWin.Views.ShortcutsSettingsPage).TypeHandle);
-        private void StaticInitializer_55_SpeechSettingsPage() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::TextExtractorWin.Views.SpeechSettingsPage).TypeHandle);
-        private void StaticInitializer_56_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
-        private void StaticInitializer_57_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
+        private void StaticInitializer_55_ProgressBar() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ProgressBar).TypeHandle);
+        private void StaticInitializer_57_ProgressBarTemplateSettings() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ProgressBarTemplateSettings).TypeHandle);
+        private void StaticInitializer_58_ProgressRing() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ProgressRing).TypeHandle);
+        private void StaticInitializer_59_ProgressRingTemplateSettings() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ProgressRingTemplateSettings).TypeHandle);
+        private void StaticInitializer_60_SpeechSettingsPage() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::TextExtractorWin.Views.SpeechSettingsPage).TypeHandle);
+        private void StaticInitializer_61_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
+        private void StaticInitializer_62_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
         private void MapAdd_0_XamlControlsResources(object instance, object key, object item)
         {
             var collection = (global::System.Collections.Generic.IDictionary<global::System.Object, global::System.Object>)instance;
@@ -446,7 +462,7 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
             var newItem = (global::System.Object)item;
             collection.Add(newItem);
         }
-        private void VectorAdd_57_IList(object instance, object item)
+        private void VectorAdd_62_IList(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::Microsoft.UI.Xaml.Controls.TreeViewNode>)instance;
             var newItem = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)item;
@@ -888,18 +904,60 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 55:   //  TextExtractorWin.Views.SpeechSettingsPage
+            case 55:   //  Microsoft.UI.Xaml.Controls.ProgressBar
+                userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Primitives.RangeBase"));
+                userType.Activator = Activate_55_ProgressBar;
+                userType.StaticInitializer = StaticInitializer_55_ProgressBar;
+                userType.AddMemberName("IsIndeterminate");
+                userType.AddMemberName("ShowError");
+                userType.AddMemberName("ShowPaused");
+                userType.AddMemberName("TemplateSettings");
+                xamlType = userType;
+                break;
+
+            case 56:   //  Microsoft.UI.Xaml.Controls.Primitives.RangeBase
+                xamlType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlSystemBaseType(typeName, type);
+                break;
+
+            case 57:   //  Microsoft.UI.Xaml.Controls.ProgressBarTemplateSettings
+                userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
+                userType.StaticInitializer = StaticInitializer_57_ProgressBarTemplateSettings;
+                userType.SetIsReturnTypeStub();
+                xamlType = userType;
+                break;
+
+            case 58:   //  Microsoft.UI.Xaml.Controls.ProgressRing
+                userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Control"));
+                userType.Activator = Activate_58_ProgressRing;
+                userType.StaticInitializer = StaticInitializer_58_ProgressRing;
+                userType.AddMemberName("IsActive");
+                userType.AddMemberName("IsIndeterminate");
+                userType.AddMemberName("Maximum");
+                userType.AddMemberName("Minimum");
+                userType.AddMemberName("TemplateSettings");
+                userType.AddMemberName("Value");
+                xamlType = userType;
+                break;
+
+            case 59:   //  Microsoft.UI.Xaml.Controls.ProgressRingTemplateSettings
+                userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
+                userType.StaticInitializer = StaticInitializer_59_ProgressRingTemplateSettings;
+                userType.SetIsReturnTypeStub();
+                xamlType = userType;
+                break;
+
+            case 60:   //  TextExtractorWin.Views.SpeechSettingsPage
                 userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
-                userType.Activator = Activate_55_SpeechSettingsPage;
-                userType.StaticInitializer = StaticInitializer_55_SpeechSettingsPage;
+                userType.Activator = Activate_60_SpeechSettingsPage;
+                userType.StaticInitializer = StaticInitializer_60_SpeechSettingsPage;
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 56:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
+            case 61:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
                 userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
-                userType.Activator = Activate_56_TreeViewNode;
-                userType.StaticInitializer = StaticInitializer_56_TreeViewNode;
+                userType.Activator = Activate_61_TreeViewNode;
+                userType.StaticInitializer = StaticInitializer_61_TreeViewNode;
                 userType.AddMemberName("Children");
                 userType.AddMemberName("Content");
                 userType.AddMemberName("Depth");
@@ -911,15 +969,15 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 57:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
+            case 62:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
                 userType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_57_IList;
-                userType.CollectionAdd = VectorAdd_57_IList;
+                userType.StaticInitializer = StaticInitializer_62_IList;
+                userType.CollectionAdd = VectorAdd_62_IList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 58:   //  Int32
+            case 63:   //  Int32
                 xamlType = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
             }
@@ -1796,52 +1854,142 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
             var that = (global::TextExtractorWin.Views.MainWindow)instance;
             return that.UISyncContext;
         }
-        private object get_86_TreeViewNode_Children(object instance)
+        private object get_86_ProgressBar_IsIndeterminate(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            return that.IsIndeterminate;
+        }
+        private void set_86_ProgressBar_IsIndeterminate(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            that.IsIndeterminate = (global::System.Boolean)Value;
+        }
+        private object get_87_ProgressBar_ShowError(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            return that.ShowError;
+        }
+        private void set_87_ProgressBar_ShowError(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            that.ShowError = (global::System.Boolean)Value;
+        }
+        private object get_88_ProgressBar_ShowPaused(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            return that.ShowPaused;
+        }
+        private void set_88_ProgressBar_ShowPaused(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            that.ShowPaused = (global::System.Boolean)Value;
+        }
+        private object get_89_ProgressBar_TemplateSettings(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressBar)instance;
+            return that.TemplateSettings;
+        }
+        private object get_90_ProgressRing_IsActive(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            return that.IsActive;
+        }
+        private void set_90_ProgressRing_IsActive(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            that.IsActive = (global::System.Boolean)Value;
+        }
+        private object get_91_ProgressRing_IsIndeterminate(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            return that.IsIndeterminate;
+        }
+        private void set_91_ProgressRing_IsIndeterminate(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            that.IsIndeterminate = (global::System.Boolean)Value;
+        }
+        private object get_92_ProgressRing_Maximum(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            return that.Maximum;
+        }
+        private void set_92_ProgressRing_Maximum(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            that.Maximum = (global::System.Double)Value;
+        }
+        private object get_93_ProgressRing_Minimum(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            return that.Minimum;
+        }
+        private void set_93_ProgressRing_Minimum(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            that.Minimum = (global::System.Double)Value;
+        }
+        private object get_94_ProgressRing_TemplateSettings(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            return that.TemplateSettings;
+        }
+        private object get_95_ProgressRing_Value(object instance)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            return that.Value;
+        }
+        private void set_95_ProgressRing_Value(object instance, object Value)
+        {
+            var that = (global::Microsoft.UI.Xaml.Controls.ProgressRing)instance;
+            that.Value = (global::System.Double)Value;
+        }
+        private object get_96_TreeViewNode_Children(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Children;
         }
-        private object get_87_TreeViewNode_Content(object instance)
+        private object get_97_TreeViewNode_Content(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Content;
         }
-        private void set_87_TreeViewNode_Content(object instance, object Value)
+        private void set_97_TreeViewNode_Content(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.Content = (global::System.Object)Value;
         }
-        private object get_88_TreeViewNode_Depth(object instance)
+        private object get_98_TreeViewNode_Depth(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Depth;
         }
-        private object get_89_TreeViewNode_HasChildren(object instance)
+        private object get_99_TreeViewNode_HasChildren(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.HasChildren;
         }
-        private object get_90_TreeViewNode_HasUnrealizedChildren(object instance)
+        private object get_100_TreeViewNode_HasUnrealizedChildren(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.HasUnrealizedChildren;
         }
-        private void set_90_TreeViewNode_HasUnrealizedChildren(object instance, object Value)
+        private void set_100_TreeViewNode_HasUnrealizedChildren(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.HasUnrealizedChildren = (global::System.Boolean)Value;
         }
-        private object get_91_TreeViewNode_IsExpanded(object instance)
+        private object get_101_TreeViewNode_IsExpanded(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.IsExpanded;
         }
-        private void set_91_TreeViewNode_IsExpanded(object instance, object Value)
+        private void set_101_TreeViewNode_IsExpanded(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.IsExpanded = (global::System.Boolean)Value;
         }
-        private object get_92_TreeViewNode_Parent(object instance)
+        private object get_102_TreeViewNode_Parent(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Parent;
@@ -2451,50 +2599,118 @@ namespace TextExtractorWin.TextExtractorWin_XamlTypeInfo
                 xamlMember.Getter = get_85_MainWindow_UISyncContext;
                 xamlMember.SetIsReadOnly();
                 break;
+            case "Microsoft.UI.Xaml.Controls.ProgressBar.IsIndeterminate":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressBar");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "IsIndeterminate", "Boolean");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_86_ProgressBar_IsIndeterminate;
+                xamlMember.Setter = set_86_ProgressBar_IsIndeterminate;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressBar.ShowError":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressBar");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "ShowError", "Boolean");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_87_ProgressBar_ShowError;
+                xamlMember.Setter = set_87_ProgressBar_ShowError;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressBar.ShowPaused":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressBar");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "ShowPaused", "Boolean");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_88_ProgressBar_ShowPaused;
+                xamlMember.Setter = set_88_ProgressBar_ShowPaused;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressBar.TemplateSettings":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressBar");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "TemplateSettings", "Microsoft.UI.Xaml.Controls.ProgressBarTemplateSettings");
+                xamlMember.Getter = get_89_ProgressBar_TemplateSettings;
+                xamlMember.SetIsReadOnly();
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressRing.IsActive":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressRing");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "IsActive", "Boolean");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_90_ProgressRing_IsActive;
+                xamlMember.Setter = set_90_ProgressRing_IsActive;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressRing.IsIndeterminate":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressRing");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "IsIndeterminate", "Boolean");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_91_ProgressRing_IsIndeterminate;
+                xamlMember.Setter = set_91_ProgressRing_IsIndeterminate;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressRing.Maximum":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressRing");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Maximum", "Double");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_92_ProgressRing_Maximum;
+                xamlMember.Setter = set_92_ProgressRing_Maximum;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressRing.Minimum":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressRing");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Minimum", "Double");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_93_ProgressRing_Minimum;
+                xamlMember.Setter = set_93_ProgressRing_Minimum;
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressRing.TemplateSettings":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressRing");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "TemplateSettings", "Microsoft.UI.Xaml.Controls.ProgressRingTemplateSettings");
+                xamlMember.Getter = get_94_ProgressRing_TemplateSettings;
+                xamlMember.SetIsReadOnly();
+                break;
+            case "Microsoft.UI.Xaml.Controls.ProgressRing.Value":
+                userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ProgressRing");
+                xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Value", "Double");
+                xamlMember.SetIsDependencyProperty();
+                xamlMember.Getter = get_95_ProgressRing_Value;
+                xamlMember.Setter = set_95_ProgressRing_Value;
+                break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Children":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Children", "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>");
-                xamlMember.Getter = get_86_TreeViewNode_Children;
+                xamlMember.Getter = get_96_TreeViewNode_Children;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Content":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Content", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_87_TreeViewNode_Content;
-                xamlMember.Setter = set_87_TreeViewNode_Content;
+                xamlMember.Getter = get_97_TreeViewNode_Content;
+                xamlMember.Setter = set_97_TreeViewNode_Content;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Depth":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Depth", "Int32");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_88_TreeViewNode_Depth;
+                xamlMember.Getter = get_98_TreeViewNode_Depth;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.HasChildren":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "HasChildren", "Boolean");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_89_TreeViewNode_HasChildren;
+                xamlMember.Getter = get_99_TreeViewNode_HasChildren;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.HasUnrealizedChildren":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "HasUnrealizedChildren", "Boolean");
-                xamlMember.Getter = get_90_TreeViewNode_HasUnrealizedChildren;
-                xamlMember.Setter = set_90_TreeViewNode_HasUnrealizedChildren;
+                xamlMember.Getter = get_100_TreeViewNode_HasUnrealizedChildren;
+                xamlMember.Setter = set_100_TreeViewNode_HasUnrealizedChildren;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.IsExpanded":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "IsExpanded", "Boolean");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_91_TreeViewNode_IsExpanded;
-                xamlMember.Setter = set_91_TreeViewNode_IsExpanded;
+                xamlMember.Getter = get_101_TreeViewNode_IsExpanded;
+                xamlMember.Setter = set_101_TreeViewNode_IsExpanded;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Parent":
                 userType = (global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::TextExtractorWin.TextExtractorWin_XamlTypeInfo.XamlMember(this, "Parent", "Microsoft.UI.Xaml.Controls.TreeViewNode");
-                xamlMember.Getter = get_92_TreeViewNode_Parent;
+                xamlMember.Getter = get_102_TreeViewNode_Parent;
                 xamlMember.SetIsReadOnly();
                 break;
             }

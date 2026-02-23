@@ -14,6 +14,7 @@
           "Microsoft.Windows.SDK.BuildTools": "10.0.26100.1",
           "Microsoft.WindowsAppSDK": "1.6.250108002",
           "System.Speech": "8.0.0",
+          "org.k2fsa.sherpa.onnx": "1.12.25",
           "Microsoft.Web.WebView2.Core.Projection": "1.0.2651.64",
           "runtimepack.Microsoft.NETCore.App.Runtime.win-x64": "8.0.22",
           "runtimepack.Microsoft.WindowsDesktop.App.Runtime.win-x64": "8.0.22",
@@ -1074,6 +1075,39 @@
           }
         }
       },
+      "org.k2fsa.sherpa.onnx/1.12.25": {
+        "dependencies": {
+          "org.k2fsa.sherpa.onnx.runtime.linux-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.linux-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.osx-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-arm64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x64": "1.12.25",
+          "org.k2fsa.sherpa.onnx.runtime.win-x86": "1.12.25"
+        },
+        "runtime": {
+          "lib/net8.0/sherpa-onnx.dll": {
+            "assemblyVersion": "1.12.25.0",
+            "fileVersion": "1.12.25.0"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {},
+      "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {},
+      "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {},
+      "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {},
+      "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {},
+      "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+        "native": {
+          "runtimes/win-x64/native/onnxruntime.dll": {
+            "fileVersion": "1.23.2.0"
+          },
+          "runtimes/win-x64/native/sherpa-onnx-c-api.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {},
       "System.Speech/8.0.0": {
         "runtime": {
           "runtimes/win/lib/net8.0/System.Speech.dll": {
@@ -1147,6 +1181,62 @@
       "sha512": "sha512-dOJ3oFeHnehVBAR98lR6YfX0JgDJkrehLqwZQqQE/iZgyye1c1TZu9oj3MBbgWP9xFApWUrb0G49KKnQWEZLtA==",
       "path": "microsoft.windowsappsdk/1.6.250108002",
       "hashPath": "microsoft.windowsappsdk.1.6.250108002.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jj/iGh0gwpP3z7NvjUu4ZY9/vhBK6bMDsGeLmvtkqO+RazEqcJke6omxMDG2GP2HTqYscpeFRxKnWAYlRqw/MQ==",
+      "path": "org.k2fsa.sherpa.onnx/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-p93S7vYj8ZtAbrOcekdie4Ec2AjvDs1sDF+SpxaVZ8g/Sc4MagdNbhasL2ObgO3APoHBY0yGEwuZ1Op910xUyg==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.linux-arm64/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.linux-arm64.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uA0akQclIKIV9TeCRreCzgSafWd7Y2TBOl2DwaX7yS0EogrepC0j/9lz4urT+WeAKmjQlxRYsF2Vn+KZLZCYJA==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.linux-x64/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.linux-x64.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XcpIRtCilKKjjrTQMKsv/VLXZ2yQV+vwldWpI43TqBjK8WYNG4ihFkJmXcuS8hKFrAYKL20ZcEiZjTpunD4TNA==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.osx-arm64/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.osx-arm64.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BGBOeo4hnW65d3nMIv9mY4Wvx7eJtT7GLKFPET0I2gvR7ldy3sPfChlybJNhHyL4Bgt3uuU3XIvHvQtXBZoNNQ==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.osx-x64/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.osx-x64.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gDaGZLmW7gv6Mu/IxaUDs1EquiQdRLQ6RsPQlZiUdqsyaE8MHLcMnjkvJ+pl0q8RGb5TPj9g540tL9vU13h3RQ==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-arm64/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.win-arm64.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vbLP/MDEsEBtByaS/Ckk58TgnJ/SEtXMcbr3l/3le30q2xNwgcAZeq9jHN0QYvA0pYtxsABYpVOhVoHUVqWzdg==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-x64/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.win-x64.1.12.25.nupkg.sha512"
+    },
+    "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+jTCvl1uqAHoEDTrrg8lKIQWUXbfqkvQpHmO/PjWib3X/HCSqcFw0DRJ5sAA3nIC2WOFUrVUrzZ2Hqua4iiS/A==",
+      "path": "org.k2fsa.sherpa.onnx.runtime.win-x86/1.12.25",
+      "hashPath": "org.k2fsa.sherpa.onnx.runtime.win-x86.1.12.25.nupkg.sha512"
     },
     "System.Speech/8.0.0": {
       "type": "package",

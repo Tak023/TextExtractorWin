@@ -711,9 +711,12 @@ C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.Windows.System.Projection.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.Windows.Widgets.Projection.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.WindowsAppRuntime.Bootstrap.Net.dll
+C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\sherpa-onnx.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\System.Speech.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\WebView2Loader.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.WindowsAppRuntime.Bootstrap.dll
+C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\onnxruntime.dll
+C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\sherpa-onnx-c-api.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.Web.WebView2.Core.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.Web.WebView2.Core.Projection.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\publish\Microsoft.UI.pri

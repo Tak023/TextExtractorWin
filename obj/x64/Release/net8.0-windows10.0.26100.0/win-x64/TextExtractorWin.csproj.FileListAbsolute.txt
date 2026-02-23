@@ -260,9 +260,12 @@ C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.Windows.System.Projection.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.Windows.Widgets.Projection.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.WindowsAppRuntime.Bootstrap.Net.dll
+C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\sherpa-onnx.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\System.Speech.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\WebView2Loader.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.WindowsAppRuntime.Bootstrap.dll
+C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\onnxruntime.dll
+C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\sherpa-onnx-c-api.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.CSharp.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.VisualBasic.Core.dll
 C:\Projects\TextExtractorWin\bin\x64\Release\net8.0-windows10.0.26100.0\win-x64\Microsoft.Win32.Primitives.dll
@@ -766,6 +769,7 @@ C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\
 C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\TextExtractorWin.AssemblyInfoInputs.cache
 C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\TextExtractorWin.AssemblyInfo.cs
 C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\TextExtractorWin.csproj.CoreCompileInputs.cache
+C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\TextExtractorWin.sourcelink.json
 C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\TextExtr.72937F6C.Up2Date
 C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\TextExtractorWin.dll
 C:\Projects\TextExtractorWin\obj\x64\Release\net8.0-windows10.0.26100.0\win-x64\refint\TextExtractorWin.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("A modern OCR text extraction tool for Windows 11")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e5e149dcdb5a215a03e683e5ab8aea3f0687cbe")]
 [assembly: System.Reflection.AssemblyProductAttribute("TextExtractor for Windows")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TextExtractorWin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

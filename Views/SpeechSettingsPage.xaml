@@ -15,9 +15,34 @@
             <ComboBox
                 x:Name="VoiceComboBox"
                 Header="Select voice"
-                Width="300"
+                Width="400"
                 SelectionChanged="VoiceComboBox_SelectionChanged"
-                Margin="0,0,0,16"/>
+                Margin="0,0,0,8"/>
+
+            <!-- Kokoro Download Panel (only visible when Kokoro voice selected but not installed) -->
+            <StackPanel x:Name="KokoroDownloadPanel" Visibility="Collapsed" Spacing="8" Margin="0,0,0,16">
+                <InfoBar x:Name="KokoroInfoBar"
+                         IsOpen="True"
+                         IsClosable="False"
+                         Severity="Informational"
+                         Title="Voice model required"
+                         Message="Kokoro voices require a one-time download (~330MB). High-quality neural voices that run entirely on your computer." />
+
+                <StackPanel Orientation="Horizontal" Spacing="12">
+                    <Button x:Name="DownloadKokoroButton" Content="Download Voices" Click="DownloadKokoroButton_Click"/>
+                    <ProgressRing x:Name="DownloadSpinner" IsActive="False" Width="24" Height="24" Visibility="Collapsed"/>
+                </StackPanel>
+
+                <ProgressBar x:Name="DownloadProgressBar" Minimum="0" Maximum="1" Value="0"
+                             Width="400" HorizontalAlignment="Left" Visibility="Collapsed"/>
+
+                <TextBlock x:Name="DownloadStatusText" Text=""
+                           Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                           TextWrapping="Wrap"/>
+            </StackPanel>
+
+            <!-- Spacer -->
+            <Border Margin="0,0,0,16"/>
 
             <!-- Speech Rate -->
             <TextBlock Text="Speech Rate" Style="{StaticResource SubtitleTextBlockStyle}" Margin="0,0,0,12"/>
